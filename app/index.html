@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kira — Malaysia in Numbers</title>
+<meta name="description" content="Malaysia's key statistics in one plain place: population 34.1 million, GDP RM1.93 trillion, inflation 1.8%, unemployment 3.2% — from the Department of Statistics Malaysia.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5257'/%3E%3Ctext x='16' y='23' font-size='19' font-weight='700' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">K</span><span class="brand-name">Kira</span><span class="brand-sub">Malaysia in Numbers</span></a>
+    <div class="search-wrap">
+      <label class="visually-hidden" for="search">Search statistics</label>
+      <input id="search" type="search" placeholder="Search: population, GDP, inflation…" autocomplete="off" aria-describedby="search-hint">
+      <ul id="search-results" class="search-results" hidden></ul>
+      <span id="search-hint" class="visually-hidden">Type at least two letters, then pick a topic or press Enter.</span>
+    </div>
+  </div>
+  <nav class="nav wrap" aria-label="Sections"></nav>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p><strong>Kira — Malaysia in Numbers.</strong> An independent presentation of public statistics. All figures from the Department of Statistics Malaysia (DOSM); see <a href="#/sources">Sources &amp; methods</a> for the releases behind every number.</p>
+    <p class="foot-note">Figures are for 2024 unless stated. Population figures are modelled estimates from the 2020 census base. This site is not affiliated with DOSM or the Government of Malaysia.</p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
